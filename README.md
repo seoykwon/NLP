@@ -58,7 +58,7 @@ cd extra/스트림릿 && streamlit run simple_legal_rag.py
 ---
 
 ## 📊 **audit/** - 감사보고서 RAG 시스템
-[Demo Video](https://youtu.be/V_4tPM80H6c)
+[Demo Video](https://youtu.be/bWLroKKYxqY)
 
 > **삼성전자 감사보고서 (2014-2024)** 11년간 데이터 분석
 
@@ -84,7 +84,7 @@ Q: 최근 5년간 매출액 추이 분석해줘
 ---
 
 ## 📈 **audit_graph/** - 그래프 분석 시스템
-[Demo Video](https://youtu.be/Lb1igX4AkeE)
+[Demo Video](https://youtu.be/Qxkq758dAgI)
 
 > **재무데이터를 네트워크 그래프로 시각화하여 관계성 분석**
 
@@ -110,7 +110,7 @@ Q: 최근 5년간 매출액 추이 분석해줘
 ---
 
 ## ⚖️ **extra/** - 법률 문서 RAG 시스템
-[Demo Video](https://youtu.be/_QXH59Qd2io)
+[Demo Video](https://youtu.be/tFz_6Sq9TaE)
 
 > **K-IFRS 기준서 + 상법** 조문 검색 및 해석
 
